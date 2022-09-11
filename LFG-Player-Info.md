@@ -49,12 +49,13 @@ If you experienced HTML, React, and Vue before, it would be very easy to underst
 
 ### Pairs
 
-### Class Color
+#### Class Color
 
 - `{{classColorStart}} ... {{classColorEnd}}`
   - The text between start and end will be colored with the class color.
   - Sample: `{{classColorStart}} some text here {{classColorEnd}}`
 
+#### Amount
 - `{{amountStart}} ... {{amountEnd}}`
   - The part between start and end will only be rendered if the amount is larger than 1.
   - Sample: `{{amountStart}} x {{amount}}{{amountEnd}}`
