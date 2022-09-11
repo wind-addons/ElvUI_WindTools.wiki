@@ -4,8 +4,7 @@
 
 ## Template
 
-The idea of template is from the trend of front-end engineering in recent years.  
-If you experienced HTML, React, and Vue before, it would be very easy to understand and use.
+The idea of template is from the trend of front-end engineering in recent years.
 
 ### Sample
 
