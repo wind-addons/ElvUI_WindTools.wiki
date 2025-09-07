@@ -19,10 +19,10 @@ The idea of template is from the trend of front-end engineering in recent years.
 ### Texts
 
 - `{{className}}`
-  - Localized Class Name
+  - Class Name (follow your client language)
 
 - `{{specName}}`
-  - Localized Specialization Name
+  - Specialization Name (follow your client language)
 
 - `{{amount}}`
   - The amount of players who has the specialization
@@ -47,7 +47,7 @@ The idea of template is from the trend of front-end engineering in recent years.
   - It should be used if you want to get an icon with aspect ratio.
   - Sample: `{{specIcon:14,18}}`
 
-### Pairs
+### Special Tags
 
 #### Class Color
 
